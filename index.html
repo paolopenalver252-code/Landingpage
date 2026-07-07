@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agencia de marketing digital especializada en centros de bienestar, clínicas privadas y terapeutas. Llenamos tu agenda con reservas constantes sin depender del boca a boca." />
+  <meta name="keywords" content="marketing digital bienestar, SEO local clínicas, reservas online, marketing para terapeutas, publicidad centros spa" />
+  <meta property="og:title" content="POTENARIS AI Growth Systems | Más Reservas para tu Centro de Salud" />
+  <meta property="og:description" content="Sistema de captación digital para centros de bienestar, clínicas y terapeutas. Resultados predecibles, mes a mes." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>POTENARIS AI Growth Systems | Más Reservas para tu Centro de Bienestar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "POTENARIS AI Growth Systems",
+    "description": "Agencia de marketing digital especializada en centros de bienestar, clínicas privadas y profesionales de la salud.",
+    "url": "https://potenaris.com",
+    "telephone": "+34-640-106-710",
+    "email": "potenaris@gmail.com",
+    "priceRange": "€€",
+    "serviceType": "Marketing Digital",
+    "areaServed": "España"
+  }
+  </script>
+
+  <style>
+    /* ── Reset ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    /* ── Tokens ── */
+    :root {
+      --bg:         #0B0F14;
+      --bg-2:       rgba(14,20,32,0.92);
+      --bg-3:       rgba(17,24,39,0.95);
+      --navy:       #123A5A;
+      --navy-2:     #164870;
+      --cyan:       #00C6D7;
+      --cyan-2:     #00e5f8;
+      --cyan-dim:   rgba(0,198,215,0.12);
+      --gold:       #D4A847;
+      --gold-dim:   rgba(212,168,71,0.12);
+      --green:      #22c55e;
+      --green-dim:  rgba(34,197,94,0.12);
+      --red:        #ef4444;
+      --red-dim:    rgba(239,68,68,0.1);
+      --white:      #ffffff;
+      --grey-50:    #f8fafc;
+      --grey-100:   #e2e8f0;
+      --grey-300:   #94a3b8;
+      --grey-500:   #64748b;
+      --grey-700:   #334155;
+      --border:     rgba(255,255,255,0.07);
+      --border-2:   rgba(255,255,255,0.12);
+      --r-sm:  6px;
+      --r-md:  12px;
+      --r-lg:  20px;
+      --r-xl:  28px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: transparent;
+      color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* ── WebGL canvas background ── */
+    #bg-canvas {
+      position: fixed; inset: 0; z-index: -1;
+      display: block; pointer-events: none;
+      width: 100%; height: 100%;
+    }
+
+    /* ── All content above canvas ── */
+    #nav, section, footer, .ticker-wrap, #wa-btn, #back-top, #gdpr, #progress-bar, .mobile-menu {
+      position: relative; z-index: 1;
+    }
+    #nav { z-index: 1000; }
+    #progress-bar { z-index: 9999; }
+    #wa-btn, #back-top, #gdpr { z-index: 900; }
+    .mobile-menu { z-index: 999; }
+
+    /* ── Scroll progress bar ── */
+    #progress-bar {
+      position: fixed; top: 0; left: 0; height: 3px; z-index: 9999;
+      background: linear-gradient(90deg, var(--cyan), var(--gold));
+      width: 0%; transition: width 0.1s linear;
+    }
+
+    /* ── Typography ── */
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.2rem,5vw,3.8rem); font-weight: 800; line-height: 1.15; }
+    h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem,3vw,2.6rem); font-weight: 700; line-height: 1.2; }
+    h3 { font-size: clamp(1.05rem,2vw,1.25rem); font-weight: 700; line-height: 1.3; }
+    h4 { font-size: 1rem; font-weight: 600; }
+    p  { color: var(--grey-100); }
+
+    /* ── Utilities ── */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section-sm { padding: 64px 0; }
+    .text-center { text-align: center; }
+    .text-cyan  { color: var(--cyan); }
+    .text-gold  { color: var(--gold); }
+    .text-grey  { color: var(--grey-300); }
+
+    .label {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--cyan);
+      margin-bottom: 16px;
+    }
+    .label::before {
+      content: ''; width: 20px; height: 2px;
+      background: var(--cyan); border-radius: 2px;
+    }
+    .label-gold { color: var(--gold); }
+    .label-gold::before { background: var(--gold); }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 700;
+      padding: 13px 28px; border-radius: 8px; cursor: pointer;
+      text-decoration: none; border: none; transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--cyan); color: var(--bg);
+      box-shadow: 0 0 24px rgba(0,198,215,0.3);
+    }
+    .btn-primary:hover { background: var(--cyan-2); transform: translateY(-2px); box-shadow: 0 0 36px rgba(0,198,215,0.5); }
+    .btn-ghost {
+      background: transparent; color: var(--white);
+      border: 1.5px solid var(--border-2);
+    }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+    .btn-gold {
+      background: var(--gold); color: var(--bg);
+      box-shadow: 0 0 24px rgba(212,168,71,0.3);
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(212,168,71,0.45); }
+    .btn-lg { padding: 16px 36px; font-size: 1rem; border-radius: 10px; }
+    .btn-icon { font-size: 1.05em; }
+
+    /* ── NAV ── */
+    #nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 18px 0; transition: all 0.3s ease;
+    }
+    #nav.scrolled {
+      background: rgba(11,15,20,0.92);
+      backdrop-filter: blur(20px);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem; font-weight: 800; color: var(--white); text-decoration: none;
+      display: flex; align-items: center; gap: 3px;
+    }
+    .logo span { color: var(--cyan); }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a {
+      color: var(--grey-300); text-decoration: none;
+      font-size: 0.88rem; font-weight: 500; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-right { display: flex; gap: 12px; align-items: center; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s; }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; background: var(--bg);
+      z-index: 999; flex-direction: column; align-items: center;
+      justify-content: center; gap: 32px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 1.5rem; font-weight: 700; color: var(--white);
+      text-decoration: none; transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--cyan); }
+    .mobile-close {
+      position: absolute; top: 24px; right: 24px;
+      font-size: 1.6rem; cursor: pointer; color: var(--grey-300);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding-top: 100px; position: relative; overflow: hidden;
+    }
+
+    .hero-content { position: relative; z-index: 1; max-width: 780px; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(0,198,215,0.1); border: 1px solid rgba(0,198,215,0.25);
+      border-radius: 50px; padding: 7px 18px;
+      font-size: 0.78rem; font-weight: 600; color: var(--cyan);
+      letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 28px;
+    }
+    .hero-eyebrow span { width: 6px; height: 6px; background: var(--cyan); border-radius: 50%; animation: pulse 2s infinite; }
+    .hero h1 { margin-bottom: 24px; }
+    .hero h1 em { font-style: normal; color: var(--cyan); }
+    .hero-sub {
+      font-size: 1.08rem; color: var(--grey-100);
+      max-width: 600px; margin-bottom: 40px; line-height: 1.7;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 64px; }
+    .hero-note {
+      font-size: 0.78rem; color: var(--grey-500);
+      display: flex; align-items: center; gap: 6px; margin-top: 14px;
+    }
+    .hero-note::before { content: '🔒'; font-size: 0.85em; }
+
+    /* Stats row */
+    .hero-stats {
+      display: flex; gap: 0; flex-wrap: wrap;
+      border: 1px solid var(--border); border-radius: var(--r-lg);
+      background: rgba(14,20,32,0.6); backdrop-filter: blur(12px);
+      overflow: hidden; width: fit-content;
+    }
+    .stat-item {
+      padding: 22px 36px; border-right: 1px solid var(--border);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem; font-weight: 800; color: var(--white); display: block;
+      line-height: 1;
+    }
+    .stat-num.cyan { color: var(--cyan); }
+    .stat-num.gold { color: var(--gold); }
+    .stat-label { font-size: 0.78rem; color: var(--grey-500); margin-top: 4px; display: block; }
+
+    /* ── TICKER ── */
+    .ticker-wrap {
+      background: rgba(18,58,90,0.35);
+      border-top: 1px solid rgba(0,198,215,0.15);
+      border-bottom: 1px solid rgba(0,198,215,0.15);
+      padding: 14px 0; overflow: hidden;
+    }
+    .ticker-track {
+      display: flex; gap: 0; animation: ticker 28s linear infinite;
+      width: max-content;
+    }
+    .ticker-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 40px; font-size: 0.82rem; font-weight: 600;
+      color: var(--grey-300); white-space: nowrap;
+    }
+    .ticker-dot { width: 5px; height: 5px; background: var(--cyan); border-radius: 50%; opacity: 0.6; }
+
+    /* ── PROBLEM SECTION ── */
+    .problem-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+      margin-top: 56px;
+    }
+    .problem-card {
+      background: var(--bg-2); border: 1px solid var(--border);
+      border-radius: var(--r-lg); padding: 32px 28px;
+      transition: all 0.3s ease; position: relative; overflow: hidden;
+    }
+    .problem-card::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(18,58,90,0.15), transparent);
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .problem-card:hover { border-color: rgba(0,198,215,0.2); transform: translateY(-4px); }
+    .problem-card:hover::after { opacity: 1; }
+    .problem-icon {
+      font-size: 1.8rem; margin-bottom: 16px; display: block;
+    }
+    .problem-card h3 { margin-bottom: 10px; }
+    .problem-card p { font-size: 0.88rem; color: var(--grey-300); }
+
+    /* ── VALUE SECTION ── */
+    .value-split {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 72px;
+      align-items: center;
+    }
+    .value-text h2 { margin-bottom: 20px; }
+    .value-text p { margin-bottom: 28px; }
+    .value-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
+    .pill {
+      background: var(--bg-2); border: 1px solid var(--border);
+      border-radius: 50px; padding: 7px 16px;
+      font-size: 0.8rem; font-weight: 600; color: var(--grey-100);
+    }
+
+    /* Dashboard widget */
+    .dashboard {
+      background: var(--bg-2); border: 1px solid var(--border);
+      border-radius: var(--r-xl); padding: 28px;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+      position: relative;
+    }
+    .dashboard-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .db-title { font-size: 0.8rem; font-weight: 700; color: var(--grey-300); letter-spacing: 0.06em; text-transform: uppercase; }
+    .db-live {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 0.72rem; font-weight: 700; color: var(--green);
+    }
+    .db-live-dot { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: pulse 1.8s infinite; }
+    .db-big-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; font-weight: 800; color: var(--white); margin-bottom: 4px; line-height: 1;
+    }
+    .db-big-label { font-size: 0.78rem; color: var(--grey-500); margin-bottom: 24px; }
+    .db-chart { display: flex; align-items: flex-end; gap: 8px; height: 80px; margin-bottom: 24px; }
+    .db-bar {
+      flex: 1; border-radius: 4px 4px 0 0;
+      background: rgba(0,198,215,0.2); position: relative;
+      transition: background 0.3s;
+    }
+    .db-bar.active { background: var(--cyan); }
+    .db-bar:hover { background: rgba(0,198,215,0.5); }
+    .db-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .db-metric {
+      background: var(--bg-3); border: 1px solid var(--border);
+      border-radius: var(--r-md); padding: 14px;
+    }
+    .db-metric-val { font-size: 1.2rem; font-weight: 800; color: var(--white); }
+    .db-metric-val.up { color: var(--green); }
+    .db-metric-label { font-size: 0.72rem; color: var(--grey-500); margin-top: 2px; }
+
+    /* ── SERVICES ── */
+    .services-header { text-align: center; margin-bottom: 56px; }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(2,1fr); gap: 24px;
+    }
+
+    .srv-card {
+      background: var(--bg-2); border: 1px solid var(--border);
+      border-radius: var(--r-xl); padding: 36px 32px;
+      position: relative; overflow: hidden;
+      transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+      display: flex; flex-direction: column;
+    }
+    .srv-card::before {
+      content: ''; position: absolute; inset: 0; opacity: 0;
+      transition: opacity 0.35s;
+    }
+    .srv-card:hover { transform: translateY(-6px); }
+    .srv-card:hover::before { opacity: 1; }
+
+    .srv-card.green::before { background: radial-gradient(ellipse at top left, rgba(34,197,94,0.07), transparent 60%); }
+    .srv-card.yellow::before { background: radial-gradient(ellipse at top left, rgba(212,168,71,0.07), transparent 60%); }
+    .srv-card.blue::before { background: radial-gradient(ellipse at top left, rgba(0,198,215,0.07), transparent 60%); }
+    .srv-card.red::before { background: radial-gradient(ellipse at top left, rgba(239,68,68,0.07), transparent 60%); }
+
+    .srv-card.green:hover { border-color: rgba(34,197,94,0.3); box-shadow: 0 20px 60px rgba(34,197,94,0.1); }
+    .srv-card.yellow:hover { border-color: rgba(212,168,71,0.3); box-shadow: 0 20px 60px rgba(212,168,71,0.1); }
+    .srv-card.blue:hover { border-color: rgba(0,198,215,0.3); box-shadow: 0 20px 60px rgba(0,198,215,0.1); }
+    .srv-card.red:hover { border-color: rgba(239,68,68,0.3); box-shadow: 0 20px 60px rgba(239,68,68,0.1); }
+
+    .srv-top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .srv-emoji { font-size: 2rem; }
+    .srv-badge {
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.07em;
+      text-transform: uppercase; padding: 5px 13px; border-radius: 50px;
+    }
+    .badge-green { background: var(--green-dim); color: var(--green); border: 1px solid rgba(34,197,94,0.25); }
+    .badge-yellow { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(212,168,71,0.25); }
+    .badge-blue { background: var(--cyan-dim); color: var(--cyan); border: 1px solid rgba(0,198,215,0.25); }
+    .badge-red { background: var(--red-dim); color: var(--red); border: 1px solid rgba(239,68,68,0.25); }
+
+    .srv-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .srv-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem; font-weight: 800; margin-bottom: 4px; line-height: 1;
+    }
+    .srv-price-note { font-size: 0.78rem; color: var(--grey-500); margin-bottom: 20px; }
+    .srv-goal {
+      font-size: 0.85rem; color: var(--grey-300); margin-bottom: 24px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .srv-includes-title {
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--grey-500); margin-bottom: 14px;
+    }
+    .srv-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 28px; }
+    .srv-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 0.85rem; color: var(--grey-100);
+    }
+    .srv-check {
+      width: 17px; height: 17px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 1px; font-size: 0.6rem; font-weight: 900;
+    }
+    .check-green { background: var(--green-dim); color: var(--green); border: 1px solid rgba(34,197,94,0.3); }
+    .check-yellow { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(212,168,71,0.3); }
+    .check-blue { background: var(--cyan-dim); color: var(--cyan); border: 1px solid rgba(0,198,215,0.3); }
+    .check-red { background: var(--red-dim); color: var(--red); border: 1px solid rgba(239,68,68,0.3); }
+
+    .srv-result {
+      margin-top: auto;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      border-radius: var(--r-md); padding: 14px 16px;
+    }
+    .srv-result-label {
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 4px;
+    }
+    .srv-result p { font-size: 0.82rem; color: var(--grey-100); }
+
+    /* ── PROCESS ── */
+    .process-section { background: var(--bg-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .process-grid {
+      display: grid; grid-template-columns: repeat(4,1fr);
+      gap: 0; margin-top: 56px; position: relative;
+    }
+    .process-grid::before {
+      content: ''; position: absolute;
+      top: 27px; left: calc(12.5% + 14px); right: calc(12.5% + 14px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--cyan), rgba(0,198,215,0.1));
+    }
+    .process-step { text-align: center; padding: 0 16px; position: relative; }
+    .step-circle {
+      width: 54px; height: 54px; border-radius: 50%;
+      background: var(--bg); border: 2px solid var(--cyan);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1rem; color: var(--cyan);
+      margin: 0 auto 20px; position: relative; z-index: 1;
+      box-shadow: 0 0 20px rgba(0,198,215,0.25);
+    }
+    .process-step h4 { margin-bottom: 8px; font-size: 0.95rem; }
+    .process-step p { font-size: 0.82rem; color: var(--grey-300); }
+
+    /* ── IDEAL ── */
+    .ideal-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+      margin-top: 56px;
+    }
+    .ideal-card {
+      background: var(--bg-2); border: 1px solid var(--border);
+      border-radius: var(--r-lg); padding: 28px 24px;
+      transition: all 0.3s ease; text-align: center;
+    }
+    .ideal-card:hover { border-color: rgba(0,198,215,0.2); transform: translateY(-3px); }
+    .ideal-icon { font-size: 2rem; margin-bottom: 14px; }
+    .ideal-card h4 { margin-bottom: 8px; }
+    .ideal-card p { font-size: 0.83rem; color: var(--grey-300); }
+
+    /* ── FAQ ── */
+    .faq-wrap { max-width: 760px; margin: 56px auto 0; }
+    .faq-item {
+      border-bottom: 1px solid var(--border); overflow: hidden;
+    }
+    .faq-q {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 0; cursor: pointer; font-weight: 600; font-size: 0.95rem;
+      transition: color 0.2s; user-select: none;
+    }
+    .faq-q:hover { color: var(--cyan); }
+    .faq-icon {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: var(--bg-2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0;
+      transition: all 0.3s ease; color: var(--grey-300);
+    }
+    .faq-item.open .faq-icon { background: var(--cyan-dim); border-color: var(--cyan); color: var(--cyan); transform: rotate(45deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+    }
+    .faq-a p { font-size: 0.88rem; color: var(--grey-300); padding-bottom: 22px; line-height: 1.7; }
+    .faq-item.open .faq-a { max-height: 300px; }
+
+    /* ── CTA / CONTACT FORM ── */
+    .cta-section {
+      background: linear-gradient(135deg, var(--navy) 0%, #0d2840 50%, var(--bg) 100%);
+      border-top: 1px solid rgba(0,198,215,0.15);
+      position: relative; overflow: hidden;
+    }
+    .cta-glow {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      width: 700px; height: 400px; border-radius: 50%;
+      background: rgba(0,198,215,0.06); filter: blur(80px);
+      pointer-events: none;
+    }
+    .cta-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 72px; align-items: center; position: relative;
+    }
+    @media(max-width:900px) {
+      .cta-inner { grid-template-columns: 1fr; gap: 48px; }
+    }
+    .cta-left h2 { margin-bottom: 16px; }
+    .cta-left p { font-size: 1rem; margin-bottom: 32px; }
+    .cta-trust { display: flex; flex-direction: column; gap: 14px; }
+    .trust-item {
+      display: flex; align-items: center; gap: 12px;
+      font-size: 0.88rem; color: var(--grey-300);
+    }
+    .trust-icon {
+      width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0;
+      background: rgba(0,198,215,0.1); border: 1px solid rgba(0,198,215,0.2);
+      display: flex; align-items: center; justify-content: center; font-size: 1rem;
+    }
+
+    /* Form styles */
+    .contact-form {
+      background: rgba(14,20,32,0.7);
+      border: 1px solid var(--border-2);
+      border-radius: var(--r-xl); padding: 40px 36px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 32px 80px rgba(0,0,0,0.4);
+    }
+    .form-title {
+      font-size: 1.1rem; font-weight: 700; margin-bottom: 6px;
+    }
+    .form-sub {
+      font-size: 0.82rem; color: var(--grey-500); margin-bottom: 28px;
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-label {
+      display: block; font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--grey-300); margin-bottom: 8px;
+    }
+    .form-input, .form-textarea {
+      width: 100%; background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border-2); border-radius: var(--r-md);
+      padding: 14px 16px; font-size: 0.92rem; font-family: 'Inter', sans-serif;
+      color: var(--white); outline: none;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .form-input::placeholder, .form-textarea::placeholder { color: var(--grey-700); }
+    .form-input:focus, .form-textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(0,198,215,0.12);
+      background: rgba(0,198,215,0.04);
+    }
+    .form-textarea { resize: vertical; min-height: 120px; line-height: 1.6; }
+    .form-hp { display: none; }
+    .form-submit {
+      width: 100%; padding: 16px; font-size: 1rem; font-weight: 800;
+      font-family: 'Inter', sans-serif; cursor: pointer;
+      background: linear-gradient(135deg, var(--cyan), #0099a8);
+      color: var(--bg); border: none; border-radius: var(--r-md);
+      margin-top: 8px; transition: all 0.25s ease;
+      box-shadow: 0 4px 20px rgba(0,198,215,0.35);
+      letter-spacing: 0.02em;
+    }
+    .form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,198,215,0.5); }
+    .form-submit:active { transform: translateY(0); }
+    .form-fine {
+      margin-top: 14px; font-size: 0.75rem; color: var(--grey-700);
+      text-align: center; display: flex; align-items: center; justify-content: center; gap: 5px;
+    }
+    /* Success state */
+    .form-success {
+      display: none; text-align: center; padding: 32px 0;
+    }
+    .form-success-icon { font-size: 3rem; margin-bottom: 16px; }
+    .form-success h4 { font-size: 1.1rem; margin-bottom: 8px; }
+    .form-success p { font-size: 0.88rem; color: var(--grey-300); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--bg); border-top: 1px solid var(--border);
+      padding: 48px 0 32px;
+    }
+    .footer-top {
+      display: flex; justify-content: space-between; flex-wrap: wrap;
+      gap: 32px; margin-bottom: 40px;
+    }
+    .footer-brand p { font-size: 0.85rem; color: var(--grey-500); max-width: 280px; margin-top: 10px; }
+    .footer-links-col h5 { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-500); margin-bottom: 16px; }
+    .footer-links-col a { display: block; color: var(--grey-300); text-decoration: none; font-size: 0.85rem; margin-bottom: 10px; transition: color 0.2s; }
+    .footer-links-col a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid var(--border); padding-top: 24px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .footer-bottom p { font-size: 0.78rem; color: var(--grey-500); }
+    .footer-bottom a { color: var(--grey-500); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--white); }
+
+    /* ── Floating WhatsApp ── */
+    #wa-btn {
+      position: fixed; bottom: 28px; right: 28px; z-index: 900;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; box-shadow: 0 8px 32px rgba(37,211,102,0.4);
+      transition: all 0.3s ease; font-size: 1.6rem;
+      animation: waFloat 3s ease-in-out infinite;
+    }
+    #wa-btn:hover { transform: scale(1.1); box-shadow: 0 12px 40px rgba(37,211,102,0.6); }
+
+    /* ── Back to top ── */
+    #back-top {
+      position: fixed; bottom: 28px; left: 28px; z-index: 900;
+      width: 44px; height: 44px; border-radius: 10px;
+      background: var(--bg-2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 1.1rem; color: var(--grey-300);
+      opacity: 0; transform: translateY(10px);
+      transition: all 0.3s ease;
+    }
+    #back-top.visible { opacity: 1; transform: translateY(0); }
+    #back-top:hover { border-color: var(--cyan); color: var(--cyan); }
+
+    /* ── GDPR Banner ── */
+    #gdpr {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 800;
+      background: var(--bg-2); border-top: 1px solid var(--border);
+      padding: 18px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+      transform: translateY(100%); transition: transform 0.5s ease;
+    }
+    #gdpr.show { transform: translateY(0); }
+    #gdpr p { font-size: 0.82rem; color: var(--grey-300); flex: 1; min-width: 200px; }
+    #gdpr p a { color: var(--cyan); }
+    .gdpr-btns { display: flex; gap: 10px; }
+    .gdpr-accept {
+      background: var(--cyan); color: var(--bg);
+      border: none; border-radius: 6px; padding: 9px 20px;
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .gdpr-reject {
+      background: transparent; color: var(--grey-300);
+      border: 1px solid var(--border); border-radius: 6px; padding: 9px 20px;
+      font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
+
+    /* ── Logo POTENARIS ── */
+    .logo-wrap { display: flex; flex-direction: column; line-height: 1; text-decoration: none; }
+    .logo-main {
+      font-family: 'Inter', sans-serif; font-size: 1.15rem; font-weight: 900;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--white);
+    }
+    .logo-main span { color: var(--cyan); }
+    .logo-sub {
+      font-family: 'Inter', sans-serif; font-size: 0.6rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey-500);
+      margin-top: 2px;
+    }
+
+    /* ── Hero layout (split) ── */
+    .hero-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 48px; align-items: center; position: relative; z-index: 1;
+    }
+    @media(max-width:900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual-wrap { display: none; }
+    }
+
+    /* ── Floating hero illustration ── */
+    .hero-visual-wrap {
+      display: flex; justify-content: center; align-items: center;
+      position: relative; height: 480px;
+    }
+    #hero-float {
+      animation: floatUpDown 5s ease-in-out infinite;
+      filter: drop-shadow(0 32px 64px rgba(0,198,215,0.18));
+      will-change: transform;
+      position: relative; z-index: 2;
+    }
+    .hero-float-ring {
+      position: absolute; border-radius: 50%;
+      border: 1px solid rgba(0,198,215,0.12);
+      animation: ringPulse 4s ease-in-out infinite;
+    }
+    .ring-1 { width: 320px; height: 320px; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: 0s; }
+    .ring-2 { width: 420px; height: 420px; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: 0.6s; opacity: 0.6; }
+    .ring-3 { width: 520px; height: 520px; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: 1.2s; opacity: 0.3; }
+
+    /* ── Animations ── */
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.15)} }
+    @keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+    @keyframes waFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes countUp { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes floatUpDown { 0%,100%{transform:translateY(0px) rotate(-2deg)} 50%{transform:translateY(-20px) rotate(2deg)} }
+    @keyframes ringPulse { 0%,100%{opacity:0.15;transform:translate(-50%,-50%) scale(1)} 50%{opacity:0.35;transform:translate(-50%,-50%) scale(1.04)} }
+
+    .reveal {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ── Responsive ── */
+    @media(max-width:1024px) {
+      .value-split { grid-template-columns: 1fr; gap: 48px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: repeat(2,1fr); gap: 40px; }
+      .process-grid::before { display: none; }
+      .ideal-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media(max-width:768px) {
+      .nav-links { display: none; }
+      .nav-right .btn { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { flex-direction: column; width: 100%; }
+      .stat-item { border-right: none; border-bottom: 1px solid var(--border); }
+      .stat-item:last-child { border-bottom: none; }
+      .problem-grid { grid-template-columns: 1fr; }
+      .ideal-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .footer-top { flex-direction: column; }
+      .footer-bottom { flex-direction: column; align-items: center; text-align: center; }
+      #back-top { display: none; }
+    }
+    @media(max-width:480px) {
+      h1 { font-size: 2rem; }
+      .hero-actions { flex-direction: column; }
+      .btn-lg { width: 100%; justify-content: center; }
+    }
+
+    /* ════════════════════════════════════════════════════════════════════
+       APPLE-STYLE OVERRIDES
+       Espacio extremo · Tipografía dominante · UI mínima · Sin ruido
+    ════════════════════════════════════════════════════════════════════ */
+
+    /* Fondo más profundo para que el túnel sea sutil */
+    :root {
+      --bg:   #06080c;
+      --bg-2: rgba(8,11,17,0.88);
+      --bg-3: rgba(10,13,20,0.94);
+    }
+    html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body { background: #06080c; }
+    #bg-canvas { background: #06080c; }
+
+    /* ── Tipografía Apple — tight tracking, generous leading ── */
+    h1 {
+      font-size: clamp(3rem, 6.5vw, 5.6rem);
+      font-weight: 800; letter-spacing: -0.04em; line-height: 1.05;
+    }
+    h2 {
+      font-size: clamp(2.1rem, 4vw, 3.6rem);
+      font-weight: 700; letter-spacing: -0.03em; line-height: 1.1;
+    }
+    h3 { font-size: 1.1rem; font-weight: 600; letter-spacing: -0.01em; }
+    h4 { font-size: 0.9rem; font-weight: 600; letter-spacing: 0.01em; }
+    p  { color: #86868b; } /* Apple's signature secondary grey */
+
+    /* ── Secciones: mucho aire ── */
+    .section { padding: 140px 0; }
+    .section-sm { padding: 96px 0; }
+
+    /* ── Labels: chip estilo Apple — sin fondo, sin línea ── */
+    .label {
+      background: none; border: none; padding: 0;
+      color: var(--cyan); font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.14em; margin-bottom: 20px;
+    }
+    .label::before { display: none; }
+    .label-gold { color: var(--gold); }
+
+    /* ── Botones Apple — pill, limpio, sin box-shadow ── */
+    .btn {
+      border-radius: 980px; font-size: 0.88rem; font-weight: 600;
+      padding: 12px 26px; letter-spacing: -0.01em;
+    }
+    .btn-lg { padding: 15px 34px; font-size: 0.95rem; }
+    .btn-primary {
+      background: #fff; color: #000;
+      box-shadow: none;
+    }
+    .btn-primary:hover { background: #f0f0f0; transform: none; box-shadow: none; }
+    .btn-ghost {
+      border: 1.5px solid rgba(255,255,255,0.18); color: var(--grey-100);
+      background: transparent;
+    }
+    .btn-ghost:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
+    .btn-gold {
+      background: var(--gold); color: #000;
+      box-shadow: none; border-radius: 980px;
+    }
+    .btn-gold:hover { transform: none; box-shadow: none; filter: brightness(1.1); }
+
+    /* ── Nav Apple ── */
+    #nav { padding: 22px 0; }
+    #nav.scrolled {
+      background: rgba(6,8,12,0.82);
+      border-bottom-color: rgba(255,255,255,0.06);
+    }
+
+    /* ── Hero: centrado, sin imagen flotante ── */
+    .hero-inner { grid-template-columns: 1fr !important; gap: 0 !important; }
+    .hero-visual-wrap { display: none !important; }
+    .hero-content { max-width: 820px; margin: 0 auto; text-align: center; }
+    .hero-eyebrow { margin-bottom: 32px; }
+    .hero h1 { margin-bottom: 28px; }
+    .hero-sub { margin: 0 auto 44px; max-width: 580px; font-size: 1.1rem; color: #86868b; }
+    .hero-actions { justify-content: center; }
+    .hero-note { justify-content: center; color: #48484a; }
+    .hero-stats {
+      margin: 72px auto 0;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 16px;
+    }
+    .stat-num { font-size: 2.2rem; letter-spacing: -0.03em; }
+    .stat-label { color: #6e6e73; font-size: 0.75rem; }
+
+    /* ── Ticker: fuera ── */
+    .ticker-wrap { display: none !important; }
+
+    /* ── Sección problema: limpia, sin fondos de tarjeta ── */
+    .problem-grid { gap: 2px; background: rgba(255,255,255,0.04); border-radius: 20px; overflow: hidden; }
+    .problem-card {
+      background: rgba(8,11,17,0.9) !important;
+      border: none !important; border-radius: 0 !important;
+      padding: 48px 36px; margin: 0;
+    }
+    .problem-card:hover { transform: none; border-color: transparent !important; }
+    .problem-icon { font-size: 1.4rem; margin-bottom: 20px; filter: grayscale(0.3); }
+
+    /* ── Sección valor: split limpio ── */
+    .value-pills .pill {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 980px; font-size: 0.78rem; color: #86868b;
+    }
+
+    /* ── Tarjetas de servicio: Apple card — muy sutil ── */
+    .services-section { background: rgba(8,11,17,0.5); }
+    .srv-card {
+      background: rgba(255,255,255,0.025) !important;
+      border: 1px solid rgba(255,255,255,0.07) !important;
+      border-radius: 20px !important;
+      padding: 40px 32px;
+    }
+    .srv-card::before { display: none !important; }
+    .srv-card:hover {
+      background: rgba(255,255,255,0.04) !important;
+      border-color: rgba(255,255,255,0.13) !important;
+      box-shadow: none !important; transform: translateY(-3px) !important;
+    }
+    .srv-card h3 { font-size: 1.05rem; font-weight: 600; }
+    .srv-goal { color: #6e6e73; font-size: 0.83rem; }
+    .srv-list li { color: #86868b; font-size: 0.83rem; }
+    .srv-result {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+    }
+    .srv-result p { color: #6e6e73; }
+    .srv-includes-title { color: #48484a; }
+    /* Badges más sutiles */
+    .srv-badge { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em; }
+    .badge-green, .badge-yellow, .badge-blue, .badge-red {
+      background: rgba(255,255,255,0.04) !important;
+      border-color: rgba(255,255,255,0.1) !important;
+    }
+    .badge-green { color: #30d158; }
+    .badge-yellow { color: #ffd60a; }
+    .badge-blue   { color: #40c8e0; }
+    .badge-red    { color: #ff453a; }
+    /* CTA buttons en tarjetas */
+    .srv-card .btn-ghost {
+      border-color: rgba(255,255,255,0.1);
+      color: #6e6e73; font-size: 0.82rem; padding: 9px 20px;
+    }
+    .srv-card .btn-ghost:hover { border-color: rgba(255,255,255,0.25); color: #fff; }
+
+    /* ── Proceso ── */
+    .process-section { background: rgba(8,11,17,0.85); border-color: rgba(255,255,255,0.05); }
+    .step-circle {
+      background: transparent;
+      border: 1.5px solid rgba(255,255,255,0.12);
+      color: #6e6e73; font-size: 0.85rem; font-weight: 700;
+      box-shadow: none;
+    }
+    .process-step h4 { color: var(--white); font-weight: 600; }
+    .process-step p { color: #6e6e73; font-size: 0.8rem; }
+    .process-grid::before { background: rgba(255,255,255,0.07); }
+
+    /* ── Ideal for: sin fondo, texto puro ── */
+    .ideal-card {
+      background: none !important;
+      border: none !important;
+      padding: 24px 20px;
+    }
+    .ideal-card:hover { transform: none; border-color: transparent !important; }
+    .ideal-icon { font-size: 1.6rem; filter: grayscale(0.2); }
+    .ideal-card h4 { font-size: 0.9rem; font-weight: 600; color: #f5f5f7; }
+    .ideal-card p { font-size: 0.8rem; color: #6e6e73; }
+
+    /* ── FAQ Apple ── */
+    .faq-item { border-bottom-color: rgba(255,255,255,0.07); }
+    .faq-q { font-size: 0.92rem; color: #f5f5f7; font-weight: 500; padding: 20px 0; }
+    .faq-icon { background: transparent; border-color: rgba(255,255,255,0.1); color: #6e6e73; }
+    .faq-item.open .faq-icon { background: transparent; }
+    .faq-a p { color: #6e6e73; font-size: 0.85rem; }
+
+    /* ── Formulario Apple ── */
+    .cta-section { background: rgba(8,11,17,0.9); border-color: rgba(255,255,255,0.06); }
+    .cta-glow { background: rgba(0,198,215,0.03); }
+    .contact-form {
+      background: rgba(255,255,255,0.02) !important;
+      border: 1px solid rgba(255,255,255,0.07) !important;
+      border-radius: 24px !important;
+      backdrop-filter: blur(20px);
+    }
+    .form-title { font-size: 1rem; font-weight: 600; color: #f5f5f7; }
+    .form-sub { color: #6e6e73; }
+    .form-label { color: #6e6e73; font-size: 0.72rem; }
+    .form-input, .form-textarea {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #f5f5f7; font-size: 0.88rem;
+      border-radius: 10px;
+    }
+    .form-input:focus, .form-textarea:focus {
+      border-color: rgba(255,255,255,0.25);
+      box-shadow: none; background: rgba(255,255,255,0.06);
+    }
+    .form-submit {
+      background: #fff; color: #000; border-radius: 980px;
+      font-weight: 700; box-shadow: none;
+    }
+    .form-submit:hover { transform: none; box-shadow: none; background: #f0f0f0; }
+    .form-fine { color: #48484a; }
+    .trust-item { color: #6e6e73; font-size: 0.85rem; }
+    .trust-icon {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      font-size: 0.9rem;
+    }
+    .cta-left p { color: #86868b; }
+
+    /* ── Footer Apple ── */
+    footer { background: #06080c; border-top-color: rgba(255,255,255,0.06); }
+    .footer-brand p { color: #6e6e73; font-size: 0.82rem; }
+    .footer-links-col h5 { color: #48484a; }
+    .footer-links-col a { color: #6e6e73; font-size: 0.82rem; }
+    .footer-links-col a:hover { color: #f5f5f7; }
+    .footer-bottom p, .footer-bottom a { color: #48484a; font-size: 0.75rem; }
+
+    /* ── Dashboard widget — más Apple ── */
+    .dashboard {
+      background: rgba(255,255,255,0.03) !important;
+      border: 1px solid rgba(255,255,255,0.07) !important;
+      border-radius: 24px !important;
+      box-shadow: none !important;
+    }
+    .db-metric {
+      background: rgba(255,255,255,0.03) !important;
+      border: 1px solid rgba(255,255,255,0.06) !important;
+      border-radius: 10px !important;
+    }
+    .db-metric-label { color: #6e6e73; }
+    .db-title { color: #6e6e73; font-size: 0.72rem; }
+
+    /* ── GDPR banner Apple ── */
+    #gdpr { background: rgba(30,30,30,0.95); border-top-color: rgba(255,255,255,0.08); backdrop-filter: blur(20px); }
+    #gdpr p { color: #86868b; }
+    .gdpr-accept { background: #fff; color: #000; border-radius: 980px; }
+    .gdpr-reject { border-radius: 980px; color: #86868b; }
+
+    /* ── WhatsApp flotante — más discreto ── */
+    #wa-btn { box-shadow: none; opacity: 0.85; animation: none; }
+    #wa-btn:hover { opacity: 1; transform: scale(1.05); }
+
+    /* ── Sección cabecera centrada ── */
+    .services-header h2, .services-header p,
+    .text-center h2, .text-center p { color: inherit; }
+    .text-grey { color: #6e6e73; }
+
+    /* ── Responsive override ── */
+    @media(max-width:768px) {
+      .section { padding: 96px 0; }
+      .hero-stats { width: 100%; }
+    }
+
+    /* ════════════════════════════════════════════════════════════
+       BOOKING VISUAL — widget de reservas con parallax + tilt
+    ════════════════════════════════════════════════════════════ */
+    .bk-wrap {
+      position: relative;
+      perspective: 1200px;
+      will-change: transform;
+    }
+    .bk-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
+      padding: 28px 26px;
+      backdrop-filter: blur(24px);
+      box-shadow: 0 40px 100px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.04) inset;
+      transform-style: preserve-3d;
+      transition: transform 0.12s ease, box-shadow 0.3s ease;
+      will-change: transform;
+    }
+    .bk-card:hover {
+      box-shadow: 0 60px 120px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.07) inset;
+    }
+
+    /* Top bar */
+    .bk-top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 18px;
+    }
+    .bk-brand {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 0.7rem; font-weight: 900; letter-spacing: 0.14em; color: #f5f5f7;
+    }
+    .bk-brand-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: #00C6D7;
+    }
+    .bk-live-pill {
+      display: flex; align-items: center; gap: 5px;
+      font-size: 0.68rem; font-weight: 600; color: #30d158;
+      background: rgba(48,209,88,0.08); border: 1px solid rgba(48,209,88,0.2);
+      border-radius: 50px; padding: 4px 10px;
+    }
+    .bk-live-dot {
+      width: 5px; height: 5px; border-radius: 50%; background: #30d158;
+      animation: pulse 1.8s infinite;
+    }
+
+    /* Service pill */
+    .bk-service {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 14px;
+      background: rgba(0,198,215,0.06); border: 1px solid rgba(0,198,215,0.15);
+      border-radius: 12px; margin-bottom: 18px;
+    }
+    .bk-service-icon { font-size: 1.3rem; }
+    .bk-service-name { font-size: 0.85rem; font-weight: 700; color: #f5f5f7; }
+    .bk-service-meta { font-size: 0.7rem; color: #6e6e73; margin-top: 2px; }
+
+    /* Calendar */
+    .bk-cal { margin-bottom: 16px; }
+    .bk-cal-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .bk-cal-month { font-size: 0.82rem; font-weight: 600; color: #f5f5f7; }
+    .bk-cal-arrow { font-size: 1rem; color: #6e6e73; padding: 0 4px; cursor: pointer; }
+    .bk-cal-grid {
+      display: grid; grid-template-columns: repeat(5,1fr); gap: 3px;
+    }
+    .bk-dl {
+      font-size: 0.62rem; font-weight: 700; color: #48484a;
+      text-align: center; padding: 4px 0; letter-spacing: 0.06em;
+    }
+    .bk-d {
+      aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
+      font-size: 0.76rem; font-weight: 500; border-radius: 7px; cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .bk-past { color: #3a3a3c; }
+    .bk-avail { color: #d1d1d6; }
+    .bk-avail:hover { background: rgba(255,255,255,0.1); }
+    .bk-sel { background: #00C6D7 !important; color: #000 !important; font-weight: 700; border-radius: 50%; }
+    .bk-full { color: #3a3a3c; text-decoration: line-through; }
+
+    /* Time slots */
+    .bk-slots-label {
+      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em;
+      color: #48484a; text-transform: uppercase; margin-bottom: 9px;
+    }
+    .bk-slots {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 6px;
+      margin-bottom: 18px;
+    }
+    .bk-slot {
+      padding: 8px 4px; text-align: center;
+      border: 1px solid rgba(255,255,255,0.08); border-radius: 8px;
+      font-size: 0.76rem; font-weight: 600; color: #86868b; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .bk-slot:hover { border-color: rgba(0,198,215,0.4); color: #00C6D7; }
+    .bk-slot-sel {
+      background: rgba(0,198,215,0.1); border-color: rgba(0,198,215,0.4); color: #00C6D7;
+    }
+
+    /* Confirm button */
+    .bk-confirm-btn {
+      width: 100%; padding: 12px;
+      background: #fff; color: #000;
+      border: none; border-radius: 980px;
+      font-size: 0.86rem; font-weight: 700;
+      font-family: 'Inter', sans-serif; cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .bk-confirm-btn:hover { background: #e8e8e8; transform: scale(1.01); }
+
+    /* Floating notification badges */
+    .bk-badge {
+      position: absolute;
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(16,20,28,0.96);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px; padding: 11px 15px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+      pointer-events: none;
+    }
+    .bk-badge-t { font-size: 0.76rem; font-weight: 600; color: #f5f5f7; }
+    .bk-badge-s { font-size: 0.68rem; color: #6e6e73; margin-top: 2px; }
+    .bk-badge-top {
+      top: -20px; right: -22px;
+      animation: bkFloat1 4s ease-in-out infinite;
+    }
+    .bk-badge-bot {
+      bottom: 50px; left: -26px;
+      animation: bkFloat2 4.8s ease-in-out infinite;
+    }
+    @keyframes bkFloat1 { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-7px)} }
+    @keyframes bkFloat2 { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(7px)} }
+
+    /* Required fields */
+    .bk-fields { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+    .bk-input {
+      width: 100%; padding: 10px 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px; outline: none;
+      font-size: 0.82rem; font-family: 'Inter', sans-serif;
+      color: #f5f5f7;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+    .bk-input::placeholder { color: #48484a; }
+    .bk-input:focus {
+      border-color: rgba(0,198,215,0.45);
+      background: rgba(0,198,215,0.04);
+      box-shadow: 0 0 0 3px rgba(0,198,215,0.1);
+    }
+    .bk-input.bk-error {
+      border-color: rgba(255,69,58,0.6) !important;
+      background: rgba(255,69,58,0.05) !important;
+      box-shadow: 0 0 0 3px rgba(255,69,58,0.1) !important;
+      animation: bkShake 0.35s ease;
+    }
+    @keyframes bkShake {
+      0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)}
+    }
+    .bk-fields-note {
+      text-align: center; font-size: 0.68rem; color: #3a3a3c; margin-top: 8px;
+    }
+
+    @media(max-width:768px) {
+      .bk-badge { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WebGL tunnel background -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Scroll progress -->
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo-wrap">
+      <span class="logo-main">POTEN<span>ARIS</span></span>
+      <span class="logo-sub">AI Growth Systems</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#problema">Por qué nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#contacto" class="btn btn-primary">Solicitar Auditoría →</a>
+    </div>
+    <div class="hamburger" id="hamburger" aria-label="Abrir menú" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menú de navegación">
+  <span class="mobile-close" id="mobile-close" aria-label="Cerrar menú">&times;</span>
+  <a href="#problema" class="mobile-link">Por qué nosotros</a>
+  <a href="#servicios" class="mobile-link">Servicios</a>
+  <a href="#proceso" class="mobile-link">Proceso</a>
+  <a href="#faq" class="mobile-link">FAQ</a>
+  <a href="#contacto" class="btn btn-primary btn-lg">Solicitar Auditoría</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span></span>
+          AI Growth Systems para Salud &amp; Bienestar
+        </div>
+        <h1>
+          Tu agenda, llena.<br />
+          <em>Cada mes.</em>
+        </h1>
+        <p class="hero-sub">
+          Construimos el sistema digital que atrae pacientes, genera reservas y fideliza clientes — de forma automática, predecible y sin depender del boca a boca.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary btn-lg">Solicitar Auditoría</a>
+          <a href="#servicios" class="btn btn-ghost btn-lg">Ver servicios</a>
+        </div>
+        <p class="hero-note">Sin permanencia · Respuesta en 24h · Confidencialidad garantizada</p>
+      </div>
+
+      <!-- Floating hero illustration -->
+      <div class="hero-visual-wrap">
+        <div class="hero-float-ring ring-1"></div>
+        <div class="hero-float-ring ring-2"></div>
+        <div class="hero-float-ring ring-3"></div>
+        <svg id="hero-float" width="340" height="420" viewBox="0 0 340 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Phone frame -->
+          <rect x="40" y="10" width="260" height="400" rx="32" fill="#0e1420" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+          <rect x="40" y="10" width="260" height="400" rx="32" fill="url(#phoneGrad)" opacity="0.6"/>
+          <!-- Screen -->
+          <rect x="54" y="30" width="232" height="360" rx="22" fill="#0B0F14"/>
+          <!-- Notch -->
+          <rect x="130" y="26" width="80" height="10" rx="5" fill="#0B0F14"/>
+          <!-- Header bar -->
+          <rect x="54" y="30" width="232" height="44" rx="22" fill="rgba(18,58,90,0.8)"/>
+          <rect x="54" y="52" width="232" height="22" fill="rgba(18,58,90,0.8)"/>
+          <circle cx="82" cy="52" r="10" fill="rgba(0,198,215,0.15)" stroke="rgba(0,198,215,0.4)" stroke-width="1"/>
+          <text x="78" y="56" fill="#00C6D7" font-size="9" font-weight="700" text-anchor="middle">AI</text>
+          <text x="108" y="48" fill="white" font-size="8" font-weight="700" font-family="Inter,sans-serif">Panel de Reservas</text>
+          <text x="108" y="60" fill="#64748b" font-size="6.5" font-family="Inter,sans-serif">POTENARIS AI Growth</text>
+          <!-- Live dot -->
+          <circle cx="265" cy="50" r="4" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+          <text x="257" y="63" fill="#22c55e" font-size="5.5" font-family="Inter,sans-serif" text-anchor="middle">LIVE</text>
+
+          <!-- Big stat -->
+          <text x="170" y="112" fill="white" font-size="36" font-weight="800" font-family="Georgia,serif" text-anchor="middle">47</text>
+          <text x="170" y="128" fill="#64748b" font-size="8" font-family="Inter,sans-serif" text-anchor="middle">Reservas este mes</text>
+
+          <!-- Mini bar chart -->
+          <g transform="translate(68,145)">
+            <rect x="0"  y="40" width="18" height="12" rx="2" fill="rgba(0,198,215,0.25)"/>
+            <rect x="22" y="30" width="18" height="22" rx="2" fill="rgba(0,198,215,0.25)"/>
+            <rect x="44" y="20" width="18" height="32" rx="2" fill="rgba(0,198,215,0.35)"/>
+            <rect x="66" y="10" width="18" height="42" rx="2" fill="rgba(0,198,215,0.5)"/>
+            <rect x="88" y="4"  width="18" height="48" rx="2" fill="#00C6D7"/>
+            <rect x="110" y="0" width="18" height="52" rx="2" fill="#00C6D7"/>
+            <rect x="132" y="6" width="18" height="46" rx="2" fill="rgba(0,198,215,0.7)"/>
+            <rect x="154" y="12" width="18" height="40" rx="2" fill="rgba(0,198,215,0.5)"/>
+            <rect x="176" y="2" width="18" height="50" rx="2" fill="#00C6D7"/>
+          </g>
+          <!-- Chart label -->
+          <text x="170" y="218" fill="#64748b" font-size="6.5" font-family="Inter,sans-serif" text-anchor="middle">Ene  Feb  Mar  Abr  May  Jun  Jul  Ago  Sep</text>
+
+          <!-- Metric cards row -->
+          <g transform="translate(62,230)">
+            <!-- Card 1 -->
+            <rect width="98" height="58" rx="10" fill="#111827" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <text x="10" y="20" fill="#22c55e" font-size="14" font-weight="800" font-family="Inter,sans-serif">+143%</text>
+            <text x="10" y="34" fill="#64748b" font-size="6.5" font-family="Inter,sans-serif">vs mes anterior</text>
+            <rect x="10" y="42" width="40" height="3" rx="1.5" fill="rgba(34,197,94,0.5)"/>
+            <!-- Card 2 -->
+            <rect x="108" width="98" height="58" rx="10" fill="#111827" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <text x="118" y="20" fill="#D4A847" font-size="14" font-weight="800" font-family="Inter,sans-serif">4.9 ★</text>
+            <text x="118" y="34" fill="#64748b" font-size="6.5" font-family="Inter,sans-serif">Reseñas Google</text>
+            <rect x="118" y="42" width="40" height="3" rx="1.5" fill="rgba(212,168,71,0.5)"/>
+          </g>
+
+          <!-- Notification card -->
+          <g transform="translate(62,302)">
+            <rect width="216" height="46" rx="10" fill="rgba(0,198,215,0.08)" stroke="rgba(0,198,215,0.2)" stroke-width="1"/>
+            <circle cx="22" cy="23" r="10" fill="rgba(0,198,215,0.15)"/>
+            <text x="22" y="27" fill="#00C6D7" font-size="9" font-weight="700" text-anchor="middle">📅</text>
+            <text x="42" y="19" fill="white" font-size="8" font-weight="700" font-family="Inter,sans-serif">Nueva reserva automática</text>
+            <text x="42" y="31" fill="#64748b" font-size="7" font-family="Inter,sans-serif">María G. · Hoy 15:30 · Sesión 60min</text>
+            <circle cx="200" cy="12" r="5" fill="#22c55e"><animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/></circle>
+          </g>
+
+          <!-- Bottom conversion rate -->
+          <text x="170" y="368" fill="white" font-size="10" font-weight="700" font-family="Inter,sans-serif" text-anchor="middle">Tasa de conversión web</text>
+          <rect x="62" y="374" width="216" height="6" rx="3" fill="rgba(255,255,255,0.07)"/>
+          <rect x="62" y="374" width="188" height="6" rx="3" fill="url(#barGrad)"/>
+          <text x="266" y="382" fill="#00C6D7" font-size="8" font-weight="700" font-family="Inter,sans-serif">87%</text>
+
+          <defs>
+            <linearGradient id="phoneGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#123A5A" stop-opacity="0.5"/>
+              <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#00C6D7"/>
+              <stop offset="100%" stop-color="#D4A847"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-stats reveal" style="margin-top:56px;">
+      <div class="stat-item">
+        <span class="stat-num cyan" data-target="187">0</span>
+        <span class="stat-label">% Más visibilidad local</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num gold" data-target="143">0</span>
+        <span class="stat-label">% Más reservas al mes</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="29" data-prefix="Desde " data-suffix="€">0</span>
+        <span class="stat-label">Para empezar hoy</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">24/7</span>
+        <span class="stat-label">Sistema automatizado</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track" id="ticker">
+    <div class="ticker-item"><span class="ticker-dot"></span>SEO Local</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Meta Ads</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Google Business</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>WhatsApp Automation</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Reservas Automáticas</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Email Marketing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Diseño Web Conversion</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Gestión de Reseñas</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Analytics Avanzado</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Captación Local</div>
+    <!-- duplicate for seamless loop -->
+    <div class="ticker-item"><span class="ticker-dot"></span>SEO Local</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Meta Ads</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Google Business</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>WhatsApp Automation</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Reservas Automáticas</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Email Marketing</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Diseño Web Conversion</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Gestión de Reseñas</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Analytics Avanzado</div>
+    <div class="ticker-item"><span class="ticker-dot"></span>Captación Local</div>
+  </div>
+</div>
+
+<!-- PROBLEM / WHY -->
+<section class="section" id="problema">
+  <div class="container">
+    <div class="text-center">
+      <div class="label">El problema</div>
+      <h2>¿Por qué tu centro no llena su agenda?</h2>
+      <p class="text-grey" style="max-width:520px;margin:14px auto 0;">La mayoría de centros de bienestar dependen del boca a boca. Eso crea incertidumbre, temporadas bajas y crecimiento lento.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <span class="problem-icon">📉</span>
+        <h3>Presencia digital débil</h3>
+        <p>Tu negocio no aparece cuando un cliente busca tus servicios en Google. Estás perdiendo reservas a diario sin saberlo.</p>
+      </div>
+      <div class="problem-card reveal reveal-delay-1">
+        <span class="problem-icon">📱</span>
+        <h3>Sin sistema de captación</h3>
+        <p>Dependes del boca a boca y de las redes sociales ocasionales. No tienes un sistema predecible que traiga clientes nuevos cada mes.</p>
+      </div>
+      <div class="problem-card reveal reveal-delay-2">
+        <span class="problem-icon">⏰</span>
+        <h3>Gestión manual agotadora</h3>
+        <p>Respondes consultas manualmente, coordinás reservas por WhatsApp y perdés tiempo valioso que deberías dedicar a tus pacientes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE PROP -->
+<section class="section" style="background:var(--bg-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="value-split">
+      <div class="value-text">
+        <div class="label label-gold">La solución</div>
+        <h2>Un sistema que trabaja<br/>mientras tú cuidas a tus pacientes.</h2>
+        <p>Construimos tu presencia digital completa: desde que alguien te busca en Google hasta que confirma su reserva, todo automatizado. Sin que tengas que hacer nada.</p>
+        <div class="value-pills">
+          <span class="pill">🔍 SEO Local</span>
+          <span class="pill">📣 Meta Ads</span>
+          <span class="pill">🤖 Automatización</span>
+          <span class="pill">📅 Reservas Online</span>
+          <span class="pill">📊 Analytics</span>
+          <span class="pill">⭐ Reseñas</span>
+          <span class="pill">💬 WhatsApp Business</span>
+          <span class="pill">📧 Email Follow-up</span>
+        </div>
+        <a href="#contacto" class="btn btn-gold btn-lg">Quiero este sistema →</a>
+      </div>
+
+      <!-- Booking Visual -->
+      <div class="bk-wrap reveal" id="bk-wrap">
+        <div class="bk-card" id="bk-card">
+
+          <!-- Top bar -->
+          <div class="bk-top">
+            <div class="bk-brand">
+              <div class="bk-brand-dot"></div>
+              POTENARIS
+            </div>
+            <div class="bk-live-pill"><span class="bk-live-dot"></span>En vivo</div>
+          </div>
+
+          <!-- Service pill -->
+          <div class="bk-service">
+            <span class="bk-service-icon">📅</span>
+            <div>
+              <div class="bk-service-name">Auditoría Gratuita</div>
+              <div class="bk-service-meta">30 min · Video llamada · Sin coste</div>
+            </div>
+          </div>
+
+          <!-- Calendar -->
+          <div class="bk-cal">
+            <div class="bk-cal-nav">
+              <span class="bk-cal-arrow">‹</span>
+              <span class="bk-cal-month">Julio 2026</span>
+              <span class="bk-cal-arrow">›</span>
+            </div>
+            <div class="bk-cal-grid">
+              <span class="bk-dl">Lu</span><span class="bk-dl">Ma</span><span class="bk-dl">Mi</span><span class="bk-dl">Ju</span><span class="bk-dl">Vi</span>
+              <span class="bk-d bk-past">1</span><span class="bk-d bk-past">2</span><span class="bk-d bk-past">3</span><span class="bk-d bk-past">4</span><span class="bk-d bk-avail">5</span>
+              <span class="bk-d bk-avail">8</span><span class="bk-d bk-avail">9</span><span class="bk-d bk-sel">10</span><span class="bk-d bk-avail">11</span><span class="bk-d bk-avail">12</span>
+              <span class="bk-d bk-avail">15</span><span class="bk-d bk-avail">16</span><span class="bk-d bk-avail">17</span><span class="bk-d bk-avail">18</span><span class="bk-d bk-full">19</span>
+              <span class="bk-d bk-avail">22</span><span class="bk-d bk-avail">23</span><span class="bk-d bk-avail">24</span><span class="bk-d bk-avail">25</span><span class="bk-d bk-avail">26</span>
+            </div>
+          </div>
+
+          <!-- Time slots -->
+          <div class="bk-slots-label">Horas disponibles · Jue 10 Jul</div>
+          <div class="bk-slots">
+            <div class="bk-slot bk-slot-sel">10:00</div>
+            <div class="bk-slot">11:00</div>
+            <div class="bk-slot">12:00</div>
+            <div class="bk-slot">15:00</div>
+            <div class="bk-slot">16:00</div>
+            <div class="bk-slot">17:00</div>
+          </div>
+
+          <!-- Required fields before booking -->
+          <div class="bk-fields">
+            <input class="bk-input" id="bk-name" type="text" placeholder="Tu nombre completo" autocomplete="name" />
+            <input class="bk-input" id="bk-contact" type="text" placeholder="Teléfono o correo" autocomplete="email" />
+          </div>
+
+          <button class="bk-confirm-btn" id="bk-confirm-btn" onclick="bkOpenCalendly();return false;">
+            Confirmar reserva →
+          </button>
+          <p class="bk-fields-note">🔒 Tus datos son confidenciales · Sin spam</p>
+        </div>
+
+        <!-- Floating badges -->
+        <div class="bk-badge bk-badge-top">
+          <span style="font-size:1.1rem;">✅</span>
+          <div>
+            <div class="bk-badge-t">María G. confirmó su cita</div>
+            <div class="bk-badge-s">Hace 2 minutos</div>
+          </div>
+        </div>
+        <div class="bk-badge bk-badge-bot">
+          <span style="font-size:1.1rem;">🔔</span>
+          <div>
+            <div class="bk-badge-t">+12 reservas esta semana</div>
+            <div class="bk-badge-s">↑ 143% vs semana anterior</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="services-header">
+      <div class="label">Servicios</div>
+      <h2>Elige tu punto de entrada</h2>
+      <p class="text-grey" style="max-width:500px;margin:14px auto 0;">Desde una auditoría rápida hasta un sistema completo de captación mensual. Cada servicio está diseñado para llevar tu agenda al siguiente nivel.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- ENTRY -->
+      <div class="srv-card green reveal">
+        <div class="srv-top">
+          <span class="srv-badge badge-green">GRATIS</span>
+          <span class="srv-step" style="color:rgba(34,197,94,0.4);font-size:0.72rem;font-weight:700;letter-spacing:0.1em;">01</span>
+        </div>
+        <h3>Auditoría de Visibilidad y Reservas Online</h3>
+        <p style="font-size:0.75rem;color:#30d158;font-weight:600;margin-bottom:10px;letter-spacing:0.04em;">✦ 100% gratuito · Sin tarjeta · Sin permanencia</p>
+        <p class="srv-goal">¿Cuántas reservas estás perdiendo sin saberlo? Detectamos los puntos ciegos de tu presencia digital y te entregamos un plan de acción claro — antes de que tu competencia lo haga primero.</p>
+        <div class="srv-includes-title">Qué incluye</div>
+        <ul class="srv-list">
+          <li><span class="srv-check check-green">✓</span>Análisis completo de tu página web</li>
+          <li><span class="srv-check check-green">✓</span>Revisión de Google Business Profile</li>
+          <li><span class="srv-check check-green">✓</span>Evaluación de redes sociales</li>
+          <li><span class="srv-check check-green">✓</span>Análisis básico de competidores locales</li>
+          <li><span class="srv-check check-green">✓</span>Informe con recomendaciones prácticas</li>
+        </ul>
+        <div class="srv-result">
+          <div class="srv-result-label" style="color:var(--green);">Resultado</div>
+          <p>Entiendes por qué no recibes suficientes reservas y tienes un plan claro para solucionarlo.</p>
+        </div>
+        <a href="#contacto" class="btn btn-ghost" style="margin-top:20px;border-color:rgba(34,197,94,0.3);color:var(--green);">Solicitar información →</a>
+      </div>
+
+      <!-- MEDIUM -->
+      <div class="srv-card yellow reveal reveal-delay-1">
+        <div class="srv-top">
+          <span class="srv-badge badge-yellow">Medium Ticket</span>
+          <span class="srv-step" style="color:rgba(212,168,71,0.4);font-size:0.72rem;font-weight:700;letter-spacing:0.1em;">02</span>
+        </div>
+        <h3>Presencia Digital Profesional + Captación Local</h3>
+        <p class="srv-goal">Un cliente busca en Google centros como el tuyo. ¿Qué encuentra? Si tu web no inspira confianza en los primeros 3 segundos, se va a la competencia. Construimos la presencia que mereces.</p>
+        <div class="srv-includes-title">Qué incluye</div>
+        <ul class="srv-list">
+          <li><span class="srv-check check-yellow">✓</span>Optimización completa Google Business Profile</li>
+          <li><span class="srv-check check-yellow">✓</span>Web optimizada para conversión (3-5 secciones)</li>
+          <li><span class="srv-check check-yellow">✓</span>Diseño responsive + botones WhatsApp y llamada</li>
+          <li><span class="srv-check check-yellow">✓</span>Formulario de reservas/contacto + Google Maps</li>
+          <li><span class="srv-check check-yellow">✓</span>SEO local básico + WhatsApp Business profesional</li>
+          <li><span class="srv-check check-yellow">✓</span>Analytics + informe de recomendaciones</li>
+        </ul>
+        <div class="srv-result">
+          <div class="srv-result-label" style="color:var(--gold);">Resultado</div>
+          <p>Te posicionas como un centro profesional serio y empiezas a recibir más solicitudes sin cambiar tu forma de trabajar.</p>
+        </div>
+        <a href="#contacto" class="btn btn-ghost" style="margin-top:20px;border-color:rgba(212,168,71,0.3);color:var(--gold);">Solicitar información →</a>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="srv-card blue reveal">
+        <div class="srv-top">
+          <span class="srv-badge badge-blue">Premium</span>
+          <span class="srv-step" style="color:rgba(0,198,215,0.4);font-size:0.72rem;font-weight:700;letter-spacing:0.1em;">03</span>
+        </div>
+        <h3>Sistema de Reservas Automatizadas + Conversión</h3>
+        <p class="srv-goal">Cada noche que tu competencia recibe reservas automáticas mientras tú duermes, es una oportunidad que no vuelve. Convierte tu web en un sistema que trabaja 24/7 incluso cuando tú no puedes.</p>
+        <div class="srv-includes-title">Qué incluye</div>
+        <ul class="srv-list">
+          <li><span class="srv-check check-blue">✓</span>Web completa (5-6 páginas)</li>
+          <li><span class="srv-check check-blue">✓</span>Sistema de reservas online integrado</li>
+          <li><span class="srv-check check-blue">✓</span>WhatsApp Business con automatización</li>
+          <li><span class="srv-check check-blue">✓</span>Funnel de captación + email automático</li>
+          <li><span class="srv-check check-blue">✓</span>SEO local inicial + Google Analytics</li>
+          <li><span class="srv-check check-blue">✓</span>Integración de calendario de reservas</li>
+        </ul>
+        <div class="srv-result">
+          <div class="srv-result-label" style="color:var(--cyan);">Resultado</div>
+          <p>Recibes reservas automáticas 24/7 sin estar pendiente del móvil. El sistema trabaja por ti.</p>
+        </div>
+        <a href="#contacto" class="btn btn-ghost" style="margin-top:20px;border-color:rgba(0,198,215,0.3);color:var(--cyan);">Solicitar información →</a>
+      </div>
+
+      <!-- HIGH TICKET -->
+      <div class="srv-card red reveal reveal-delay-1">
+        <div class="srv-top">
+          <span class="srv-badge badge-red">High Ticket</span>
+          <span class="srv-step" style="color:rgba(239,68,68,0.4);font-size:0.72rem;font-weight:700;letter-spacing:0.1em;">04</span>
+        </div>
+        <h3>Sistema de Captación y Crecimiento Mensual</h3>
+        <p class="srv-goal">Los negocios que crecen no esperan que los pacientes aparezcan solos. Tienen un sistema que los trae, mes a mes, sin depender de nadie. ¿Cuánto tiempo más vas a dejar ese crecimiento en manos del azar?</p>
+        <div class="srv-includes-title">Qué incluye</div>
+        <ul class="srv-list">
+          <li><span class="srv-check check-red">✓</span>Gestión de campañas Meta Ads (FB + Instagram)</li>
+          <li><span class="srv-check check-red">✓</span>Optimización SEO local continua</li>
+          <li><span class="srv-check check-red">✓</span>Gestión de reseñas online</li>
+          <li><span class="srv-check check-red">✓</span>Automatización WhatsApp + seguimiento leads</li>
+          <li><span class="srv-check check-red">✓</span>Estrategia de contenido en redes sociales</li>
+          <li><span class="srv-check check-red">✓</span>Reportes mensuales + mejoras continuas</li>
+        </ul>
+        <div class="srv-result">
+          <div class="srv-result-label" style="color:var(--red);">Resultado</div>
+          <p>Dejas de depender del boca a boca y recibes clientes nuevos cada mes de forma constante y predecible.</p>
+        </div>
+        <a href="#contacto" class="btn btn-ghost" style="margin-top:20px;border-color:rgba(239,68,68,0.3);color:var(--red);">Solicitar información →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process-section" id="proceso">
+  <div class="container">
+    <div class="text-center">
+      <div class="label">Cómo trabajamos</div>
+      <h2>De cero a reservas en 4 pasos</h2>
+      <p class="text-grey" style="max-width:480px;margin:14px auto 0;">Un proceso claro, sin tecnicismos y completamente orientado a resultados medibles.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="step-circle">01</div>
+        <h4>Auditoría</h4>
+        <p>Analizamos tu situación actual y detectamos los puntos de fuga que te están costando reservas.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="step-circle">02</div>
+        <h4>Estrategia</h4>
+        <p>Diseñamos un plan de acción personalizado según tus objetivos, tu mercado local y tu presupuesto.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="step-circle">03</div>
+        <h4>Ejecución</h4>
+        <p>Implementamos todo: web, SEO, redes, automatizaciones y campañas. Tú solo apruebas.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="step-circle">04</div>
+        <h4>Crecimiento</h4>
+        <p>Monitorizamos, optimizamos y escalamos mes a mes para que tus reservas no paren de crecer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAL FOR -->
+<section class="section" id="ideal">
+  <div class="container">
+    <div class="text-center">
+      <div class="label">¿Es para ti?</div>
+      <h2>Trabajamos con negocios de salud &amp; bienestar</h2>
+    </div>
+    <div class="ideal-grid">
+      <div class="ideal-card reveal">
+        <div class="ideal-icon">🏥</div>
+        <h4>Clínicas Privadas</h4>
+        <p>Fisioterapia, psicología, nutrición, medicina estética y otras especialidades.</p>
+      </div>
+      <div class="ideal-card reveal reveal-delay-1">
+        <div class="ideal-icon">🧘</div>
+        <h4>Centros de Bienestar</h4>
+        <p>Yoga, pilates, meditación, masajes, spa y terapias alternativas.</p>
+      </div>
+      <div class="ideal-card reveal reveal-delay-2">
+        <div class="ideal-icon">👨‍⚕️</div>
+        <h4>Terapeutas Independientes</h4>
+        <p>Psicólogos, coaches, nutricionistas y profesionales autónomos.</p>
+      </div>
+      <div class="ideal-card reveal">
+        <div class="ideal-icon">✨</div>
+        <h4>Centros de Estética</h4>
+        <p>Peluquerías, centros de belleza, micropigmentación y estética avanzada.</p>
+      </div>
+      <div class="ideal-card reveal reveal-delay-1">
+        <div class="ideal-icon">💪</div>
+        <h4>Entrenadores Personales</h4>
+        <p>Gimnasios boutique, crossfit, pilates reformer y deportes especializados.</p>
+      </div>
+      <div class="ideal-card reveal reveal-delay-2">
+        <div class="ideal-icon">🌿</div>
+        <h4>Cualquier Negocio Local</h4>
+        <p>Si tienes clientes recurrentes y quieres crecer de forma estable, trabajamos contigo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--bg-2);border-top:1px solid var(--border);" id="faq">
+  <div class="container">
+    <div class="text-center">
+      <div class="label">FAQ</div>
+      <h2>Preguntas frecuentes</h2>
+    </div>
+    <div class="faq-wrap">
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Cuánto tiempo tarda en verse resultados?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>Depende del servicio. Con la auditoría recibes el informe en 72h. Con la presencia digital profesional, la web queda lista en 7-14 días y las primeras consultas suelen llegar en las 2-3 semanas siguientes. Con el plan de captación mensual, los resultados se consolidan en el primer mes y escalan progresivamente.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Necesito tener web actualmente?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>No es necesario. Podemos partir desde cero o mejorar lo que ya tienes. Si tienes una web antigua, la optimizamos. Si no tienes nada, la construimos desde cero. El punto de partida no importa, lo que importa es a dónde quieres llegar.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Hay permanencia en los servicios mensuales?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>No. Aunque recomendamos un mínimo de 3 meses para ver resultados consistentes, no hay contrato de permanencia obligatorio. Puedes cancelar cuando quieras con 30 días de preaviso. Confiamos en los resultados, no en contratos.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Qué pasa si no estoy satisfecho con los resultados?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>Trabajamos con total transparencia. Recibes reportes mensuales detallados con todas las métricas relevantes. Si en algún momento sientes que no estamos cumpliendo los objetivos acordados, lo revisamos juntos y ajustamos la estrategia. Tu éxito es nuestro éxito.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Tengo que hacer algo yo o lo gestionáis vosotros?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>Nuestra filosofía es que tú te centres en tu negocio y nosotros nos encargamos de lo digital. Solo necesitamos tu aprobación en los puntos clave (diseño web, textos principales, creatividades de anuncios). El día a día lo gestionamos nosotros por completo.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          ¿Trabajáis solo en España o también en Latinoamérica?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">
+          <p>Trabajamos con negocios en cualquier país de habla hispana. El SEO local y las campañas se adaptan perfectamente a cualquier mercado geográfico. Hemos ayudado a negocios en España, México, Argentina y Colombia.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM / CTA -->
+<section class="section cta-section" id="contacto">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <div class="cta-inner">
+
+      <!-- Left: copy + trust -->
+      <div class="cta-left">
+        <div class="label">Solicitar Auditoría</div>
+        <h2>Descubre qué está frenando tus reservas.</h2>
+        <p>Cuéntanos un poco sobre tu negocio y te contactamos en menos de 24h con un análisis inicial gratuito.</p>
+        <div class="cta-trust">
+          <div class="trust-item">
+            <div class="trust-icon">⚡</div>
+            <span>Respuesta garantizada en menos de 24 horas</span>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">🔒</div>
+            <span>Información 100% confidencial · Sin spam</span>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">🎯</div>
+            <span>Sin compromiso ni permanencia de ningún tipo</span>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">💬</div>
+            <span>También disponibles por <a href="https://wa.me/34640106710" style="color:var(--cyan);text-decoration:none;" target="_blank" rel="noopener noreferrer">WhatsApp</a> o <a href="tel:+34640106710" style="color:var(--cyan);text-decoration:none;">640 106 710</a></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="contact-form reveal">
+        <div id="form-fields">
+          <div class="form-title">Empieza hoy</div>
+          <div class="form-sub">Rellena el formulario y te llamamos nosotros</div>
+
+          <form id="contact-form" novalidate>
+            <!-- Honeypot anti-spam -->
+            <div class="form-hp" aria-hidden="true">
+              <input type="text" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="field-name">Nombre completo</label>
+              <input
+                class="form-input" type="text" id="field-name" name="name"
+                placeholder="Ej: María García" autocomplete="name" required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="field-contact">Teléfono o correo</label>
+              <input
+                class="form-input" type="text" id="field-contact" name="contact"
+                placeholder="Ej: 612 345 678 o maria@centro.com"
+                autocomplete="email" required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="field-about">Cuéntanos algo de vosotros</label>
+              <textarea
+                class="form-textarea" id="field-about" name="about"
+                placeholder="¿A qué os dedicáis? ¿Cuánto tiempo lleváis? ¿Cuál es vuestro mayor reto ahora mismo para conseguir más clientes?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="button" class="form-submit" onclick="Calendly.initPopupWidget({url:'https://calendly.com/potenaris/new-meeting'});return false;">
+              Solicitar mi Auditoría Gratuita →
+            </button>
+            <p class="form-fine">🔒 Tus datos están seguros · No compartimos información con terceros</p>
+          </form>
+        </div>
+
+        <!-- Success message (shown after submit) -->
+        <div class="form-success" id="form-success">
+          <div class="form-success-icon">✅</div>
+          <h4>¡Mensaje recibido!</h4>
+          <p>Gracias por contactarnos. Nos pondremos en contacto contigo en menos de 24 horas para hablar sobre cómo podemos ayudarte a conseguir más reservas.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo-wrap">
+          <span class="logo-main">POTEN<span>ARIS</span></span>
+          <span class="logo-sub">AI Growth Systems</span>
+        </a>
+        <p style="margin-top:12px;">Marketing digital especializado en centros de bienestar, clínicas y terapeutas. Llenamos tu agenda, mes a mes.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Servicios</h5>
+        <a href="#servicios">Auditoría de Visibilidad</a>
+        <a href="#servicios">Presencia Digital</a>
+        <a href="#servicios">Reservas Automatizadas</a>
+        <a href="#servicios">Captación Mensual</a>
+      </div>
+      <div class="footer-links-col">
+        <h5>Empresa</h5>
+        <a href="#problema">Por qué nosotros</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-links-col">
+        <h5>Contacto</h5>
+        <a href="mailto:potenaris@gmail.com">potenaris@gmail.com</a>
+        <a href="tel:+34640106710">640 106 710</a>
+        <a href="https://wa.me/34640106710" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 POTENARIS AI Growth Systems. Todos los derechos reservados.</p>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Aviso Legal</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/34640106710" id="wa-btn" rel="noopener noreferrer" target="_blank" aria-label="Contactar por WhatsApp">
+  💬
+</a>
+
+<!-- Back to top -->
+<button id="back-top" aria-label="Volver arriba">↑</button>
+
+<!-- GDPR Banner -->
+<div id="gdpr" role="banner" aria-label="Aviso de cookies">
+  <p>Usamos cookies para mejorar tu experiencia. Al continuar, aceptas nuestra <a href="#">Política de Cookies</a>. Solo usamos cookies esenciales y de análisis.</p>
+  <div class="gdpr-btns">
+    <button class="gdpr-accept" id="gdpr-accept">Aceptar</button>
+    <button class="gdpr-reject" id="gdpr-reject">Rechazar</button>
+  </div>
+</div>
+
+<script>
+(function() {
+  'use strict';
+
+  // ── Progress bar ──
+  const progressBar = document.getElementById('progress-bar');
+  function updateProgress() {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    progressBar.style.width = (scrolled / total * 100) + '%';
+  }
+
+  // ── Nav scroll ──
+  const nav = document.getElementById('nav');
+  function updateNav() {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  }
+
+  // ── Back to top ──
+  const backTop = document.getElementById('back-top');
+  function updateBackTop() {
+    backTop.classList.toggle('visible', window.scrollY > 400);
+  }
+  backTop.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ── Scroll handler (throttled) ──
+  let ticking = false;
+  window.addEventListener('scroll', function() {
+    if (!ticking) {
+      requestAnimationFrame(function() {
+        updateProgress();
+        updateNav();
+        updateBackTop();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  // ── Reveal on scroll ──
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(function(el) { revealObserver.observe(el); });
+
+  // ── Counter animation ──
+  function animateCounter(el, target, duration) {
+    var prefix = el.dataset.prefix || '';
+    var suffix = el.dataset.suffix || '';
+    var start = 0;
+    var startTime = null;
+    function step(timestamp) {
+      if (!startTime) startTime = timestamp;
+      var progress = Math.min((timestamp - startTime) / duration, 1);
+      var ease = 1 - Math.pow(1 - progress, 3);
+      var current = Math.floor(ease * target);
+      el.textContent = prefix + current + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var countersStarted = false;
+  var statsSection = document.querySelector('.hero-stats');
+  var counterObserver = new IntersectionObserver(function(entries) {
+    if (entries[0].isIntersecting && !countersStarted) {
+      countersStarted = true;
+      document.querySelectorAll('[data-target]').forEach(function(el) {
+        animateCounter(el, parseInt(el.dataset.target), 1800);
+      });
+      // Dashboard counter
+      var dashCounter = document.getElementById('counter-reservas');
+      if (dashCounter) animateCounter(dashCounter, 47, 1600);
+    }
+  }, { threshold: 0.3 });
+  if (statsSection) counterObserver.observe(statsSection);
+
+  // Also trigger dashboard counter when visible
+  var dashboard = document.querySelector('.dashboard');
+  if (dashboard) {
+    var dashObs = new IntersectionObserver(function(entries) {
+      if (entries[0].isIntersecting) {
+        var dashCounter = document.getElementById('counter-reservas');
+        if (dashCounter && dashCounter.textContent === '0') {
+          animateCounter(dashCounter, 47, 1600);
+        }
+        dashObs.unobserve(dashboard);
+      }
+    }, { threshold: 0.3 });
+    dashObs.observe(dashboard);
+  }
+
+  // ── Mobile menu ──
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobile-menu');
+  var mobileClose = document.getElementById('mobile-close');
+
+  function openMenu() {
+    mobileMenu.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  hamburger.addEventListener('click', openMenu);
+  hamburger.addEventListener('keydown', function(e) { if (e.key === 'Enter') openMenu(); });
+  mobileClose.addEventListener('click', closeMenu);
+
+  document.querySelectorAll('.mobile-link').forEach(function(link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // ── FAQ accordion ──
+  document.querySelectorAll('.faq-q').forEach(function(q) {
+    q.addEventListener('click', function() {
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // ── Smooth scroll for all anchor links ──
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        var offset = 72;
+        var top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ── GDPR ──
+  if (!localStorage.getItem('gdpr-choice')) {
+    setTimeout(function() {
+      document.getElementById('gdpr').classList.add('show');
+    }, 2000);
+  }
+  document.getElementById('gdpr-accept').addEventListener('click', function() {
+    localStorage.setItem('gdpr-choice', 'accepted');
+    document.getElementById('gdpr').classList.remove('show');
+  });
+  document.getElementById('gdpr-reject').addEventListener('click', function() {
+    localStorage.setItem('gdpr-choice', 'rejected');
+    document.getElementById('gdpr').classList.remove('show');
+  });
+
+  // ── DB chart bar hover ──
+  document.querySelectorAll('.db-bar').forEach(function(bar) {
+    bar.addEventListener('mouseenter', function() {
+      bar.style.background = 'rgba(0,198,215,0.6)';
+    });
+    bar.addEventListener('mouseleave', function() {
+      bar.style.background = bar.classList.contains('active') ? 'var(--cyan)' : 'rgba(0,198,215,0.2)';
+    });
+  });
+
+  // ── Contact form submit ──
+  var contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Honeypot check
+      if (contactForm.querySelector('[name="website"]').value) return;
+
+      var name    = document.getElementById('field-name').value.trim();
+      var contact = document.getElementById('field-contact').value.trim();
+      var about   = document.getElementById('field-about').value.trim();
+
+      if (!name || !contact || !about) {
+        // Simple inline validation highlight
+        [['field-name', name], ['field-contact', contact], ['field-about', about]].forEach(function(pair) {
+          var el = document.getElementById(pair[0]);
+          if (!pair[1]) {
+            el.style.borderColor = 'var(--red)';
+            el.style.boxShadow = '0 0 0 3px rgba(239,68,68,0.12)';
+          } else {
+            el.style.borderColor = '';
+            el.style.boxShadow = '';
+          }
+        });
+        return;
+      }
+
+      // Show success state
+      document.getElementById('form-fields').style.display = 'none';
+      document.getElementById('form-success').style.display = 'block';
+    });
+
+    // Clear error state on input
+    ['field-name','field-contact','field-about'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('input', function() {
+          el.style.borderColor = '';
+          el.style.boxShadow = '';
+        });
+      }
+    });
+  }
+
+  // ── Booking: validate fields before opening Calendly ──
+  window.bkOpenCalendly = function() {
+    var nameEl    = document.getElementById('bk-name');
+    var contactEl = document.getElementById('bk-contact');
+    var name      = nameEl    ? nameEl.value.trim()    : '';
+    var contact   = contactEl ? contactEl.value.trim() : '';
+    var ok = true;
+
+    [{ el: nameEl, val: name }, { el: contactEl, val: contact }].forEach(function(f) {
+      if (!f.el) return;
+      f.el.classList.remove('bk-error');
+      if (!f.val) {
+        f.el.classList.add('bk-error');
+        /* re-trigger animation on repeated submit */
+        void f.el.offsetWidth;
+        f.el.classList.add('bk-error');
+        ok = false;
+      }
+    });
+
+    if (ok && typeof Calendly !== 'undefined') {
+      Calendly.initPopupWidget({ url: 'https://calendly.com/potenaris/new-meeting' });
+    } else if (ok) {
+      /* fallback if Calendly script not loaded (file:// offline) */
+      window.open('https://calendly.com/potenaris/new-meeting', '_blank');
+    }
+
+    /* clear error border on typing */
+    [nameEl, contactEl].forEach(function(el) {
+      if (!el) return;
+      el.addEventListener('input', function() { el.classList.remove('bk-error'); }, { once: true });
+    });
+  };
+
+  // ── Booking visual: scroll parallax + mouse tilt ──
+  var bkWrap = document.getElementById('bk-wrap');
+  var bkCard = document.getElementById('bk-card');
+  if (bkWrap && bkCard) {
+    /* Scroll parallax — floats up/down relative to scroll position */
+    window.addEventListener('scroll', function() {
+      var rect = bkWrap.getBoundingClientRect();
+      var vh   = window.innerHeight;
+      var progress = (vh * 0.5 - rect.top - rect.height * 0.5) / vh;
+      bkWrap.style.transform = 'translateY(' + (progress * 50).toFixed(2) + 'px)';
+    }, { passive: true });
+
+    /* Mouse 3D tilt */
+    var bkSection = bkWrap.closest('.value-split') || bkWrap.parentElement;
+    var tiltTarget = { rx: 0, ry: 0 };
+    var tiltCurr   = { rx: 0, ry: 0 };
+    var tiltRaf    = null;
+
+    function animateTilt() {
+      tiltCurr.rx += (tiltTarget.rx - tiltCurr.rx) * 0.08;
+      tiltCurr.ry += (tiltTarget.ry - tiltCurr.ry) * 0.08;
+      bkCard.style.transform = 'rotateX(' + tiltCurr.rx.toFixed(2) + 'deg) rotateY(' + tiltCurr.ry.toFixed(2) + 'deg)';
+      tiltRaf = requestAnimationFrame(animateTilt);
+    }
+
+    bkCard.addEventListener('mousemove', function(e) {
+      var r  = bkCard.getBoundingClientRect();
+      var dx = (e.clientX - r.left - r.width  * 0.5) / (r.width  * 0.5);
+      var dy = (e.clientY - r.top  - r.height * 0.5) / (r.height * 0.5);
+      tiltTarget.rx = -dy * 10;
+      tiltTarget.ry =  dx * 12;
+    });
+
+    bkCard.addEventListener('mouseenter', function() {
+      if (!tiltRaf) tiltRaf = requestAnimationFrame(animateTilt);
+    });
+
+    bkCard.addEventListener('mouseleave', function() {
+      tiltTarget.rx = 0; tiltTarget.ry = 0;
+      setTimeout(function() {
+        cancelAnimationFrame(tiltRaf); tiltRaf = null;
+        bkCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      }, 500);
+    });
+  }
+
+  // ── Hero image parallax on scroll ──
+  var heroFloat = document.getElementById('hero-float');
+  var heroVisual = document.querySelector('.hero-visual-wrap');
+  if (heroFloat && heroVisual) {
+    window.addEventListener('scroll', function() {
+      var scrollY = window.scrollY;
+      var heroH = document.querySelector('.hero').offsetHeight;
+      if (scrollY < heroH * 1.2) {
+        var progress = scrollY / heroH;
+        // Moves up faster than page scroll (parallax) + slight tilt
+        var translateY = -scrollY * 0.28;
+        var rotate = -2 + progress * 8;
+        var scale = 1 - progress * 0.12;
+        var opacity = 1 - progress * 0.8;
+        heroFloat.style.transform = 'translateY(' + translateY + 'px) rotate(' + rotate + 'deg) scale(' + scale + ')';
+        heroVisual.style.opacity = opacity;
+      }
+    }, { passive: true });
+  }
+
+})();
+</script>
+
+<!-- ── PURE WebGL TUNNEL — vanishing point · additive blend · 3-pass bloom ── -->
+<script>
+(function () {
+  var canvas = document.getElementById('bg-canvas');
+  var gl = canvas.getContext('webgl', {
+    alpha: false, premultipliedAlpha: false,
+    antialias: false, preserveDrawingBuffer: false,
+    powerPreference: 'high-performance'
+  });
+  if (!gl) return;
+
+  /* ─── Vertex shader ────────────────────────────────────────────────────
+     Positions live entirely on the GPU.
+     Each particle is defined by: angle (lane), radius, phase (start offset),
+     speed. Time uniform drives z = fract(phase + time*speed) → 0=horizon 1=camera.
+     Cubic easing: z³ → slow far, FAST close (the hypervelocity rush).
+  ─────────────────────────────────────────────────────────────────────── */
+  var VS = [
+    'attribute float aAngle;',
+    'attribute float aRadius;',
+    'attribute float aPhase;',
+    'attribute float aSpeed;',
+    'attribute float aSize;',
+    'attribute vec3  aColor;',
+    'uniform   float uTime;',
+    'uniform   float uAspect;',
+    'uniform   float uSizeBoost;',
+    'uniform   float uAlphaMul;',
+    'uniform   float uDriftX;',
+    'uniform   float uDriftY;',
+    'varying   vec3  vColor;',
+    'varying   float vDepth;',
+    'varying   float vAlpha;',
+    'void main(){',
+    '  float z = fract(aPhase + uTime * aSpeed);',
+    '  float d = z * z * z;',        /* cubic: rush feel */
+    '  float x = (cos(aAngle)*aRadius*d + uDriftX) / uAspect;',
+    '  float y =  sin(aAngle)*aRadius*d + uDriftY;',
+    '  gl_Position  = vec4(x, y, 0.0, 1.0);',
+    '  gl_PointSize = mix(0.3, aSize * uSizeBoost, d * d);',
+    '  vColor = aColor;',
+    '  vDepth = z;',
+    '  vAlpha = uAlphaMul;',
+    '}'
+  ].join('\n');
+
+  /* ─── Fragment shader ──────────────────────────────────────────────────
+     Gaussian soft disc: exp(-k·r²) — bright core → invisible edge.
+     Additive blend (set below) means overlapping particles ACCUMULATE light.
+     That accumulation near the vanishing point IS the bloom effect.
+  ─────────────────────────────────────────────────────────────────────── */
+  var FS = [
+    'precision mediump float;',
+    'varying vec3  vColor;',
+    'varying float vDepth;',
+    'varying float vAlpha;',
+    'void main(){',
+    '  vec2  uv   = gl_PointCoord - 0.5;',
+    '  float dist = length(uv);',
+    '  if(dist > 0.5) discard;',
+    '  float a = exp(-7.0 * dist * dist) * vDepth * 1.1 * vAlpha;',
+    '  vec3  c = mix(vColor * 0.9, vColor * 0.2, dist * 2.0);',
+    '  gl_FragColor = vec4(c * a, a);',
+    '}'
+  ].join('\n');
+
+  function mkShader(type, src) {
+    var s = gl.createShader(type);
+    gl.shaderSource(s, src); gl.compileShader(s); return s;
+  }
+  var prog = gl.createProgram();
+  gl.attachShader(prog, mkShader(gl.VERTEX_SHADER,   VS));
+  gl.attachShader(prog, mkShader(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+
+  /* ─── Attribute / uniform handles ────────────────────────────────────── */
+  var A = function(n){ return gl.getAttribLocation(prog, n); };
+  var U = function(n){ return gl.getUniformLocation(prog, n); };
+  var aAngle = A('aAngle'), aRadius = A('aRadius'), aPhase  = A('aPhase');
+  var aSpeed = A('aSpeed'), aSize   = A('aSize'),   aColor  = A('aColor');
+  var uTime  = U('uTime'), uAspect = U('uAspect'), uSzB = U('uSizeBoost');
+  var uAlpM  = U('uAlphaMul'), uDX = U('uDriftX'), uDY = U('uDriftY');
+
+  /* ─── Particle definitions (static — GPU does the movement) ─────────── */
+  var N   = 4000;
+  var ang = new Float32Array(N), rad  = new Float32Array(N);
+  var ph  = new Float32Array(N), spd  = new Float32Array(N);
+  var sz  = new Float32Array(N), col  = new Float32Array(N * 3);
+
+  /* Palette: electric cyan #00C6D7, cold white, deep navy, dim teal */
+  var CYAN  = [0.000, 0.776, 0.843];
+  var COLD  = [0.780, 0.940, 1.000];
+  var NAVY  = [0.025, 0.140, 0.220];
+  var TEAL  = [0.000, 0.260, 0.360];
+
+  for (var i = 0; i < N; i++) {
+    ang[i] = Math.random() * 6.2832;
+    ph[i]  = Math.random();
+    var inner = Math.random() < 0.68;
+    if (inner) {
+      rad[i] = Math.pow(Math.random(), 1.9) * 1.85; /* concentrated at axis */
+      spd[i] = 0.08 + Math.random() * 0.42;
+      sz[i]  = 6  + Math.random() * 9;
+      var t  = Math.random();
+      var c  = t < 0.06 ? COLD : t < 0.84 ? CYAN : NAVY;
+    } else {
+      rad[i] = 1.9 + Math.random() * 7.2;           /* sparse outer halo */
+      spd[i] = 0.02 + Math.random() * 0.07;
+      sz[i]  = 2  + Math.random() * 4;
+      var c  = Math.random() < 0.38 ? TEAL : NAVY;
+    }
+    col[i*3] = c[0]; col[i*3+1] = c[1]; col[i*3+2] = c[2];
+  }
+
+  function mkBuf(data, attr, sz) {
+    var b = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, b);
+    gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(attr);
+    gl.vertexAttribPointer(attr, sz, gl.FLOAT, false, 0, 0);
+  }
+  mkBuf(ang, aAngle,  1); mkBuf(rad, aRadius, 1);
+  mkBuf(ph,  aPhase,  1); mkBuf(spd, aSpeed,  1);
+  mkBuf(sz,  aSize,   1); mkBuf(col, aColor,  3);
+
+  /* ─── GL state: ADDITIVE blending ──────────────────────────────────────
+     gl.SRC_ALPHA + gl.ONE means destination += source*alpha
+     Overlapping light beams ADD up → gets brighter. No post-process needed.
+  ─────────────────────────────────────────────────────────────────────── */
+  gl.enable(gl.BLEND);
+  gl.blendFunc(gl.SRC_ALPHA, gl.ONE);
+  gl.disable(gl.DEPTH_TEST);
+
+  /* ─── Resize ─────────────────────────────────────────────────────────── */
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    canvas.width  = Math.floor(window.innerWidth  * dpr);
+    canvas.height = Math.floor(window.innerHeight * dpr);
+    canvas.style.width  = window.innerWidth  + 'px';
+    canvas.style.height = window.innerHeight + 'px';
+  }
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  /* ─── Render loop ───────────────────────────────────────────────────────
+     3-pass per frame = simulated bloom:
+       Pass 1 — core particles  (true size, full alpha)
+       Pass 2 — glow halo       (4.5× size, 5.5% alpha)  → soft corona
+       Pass 3 — cinematic bloom (9× size,   1.8% alpha)  → wide light diffusion
+     Additive blend on all 3 → photon accumulation at vanishing point.
+  ─────────────────────────────────────────────────────────────────────── */
+  /* ─── Mouse parallax ──────────────────────────────────────────────────── */
+  var mouseTargetX = 0, mouseTargetY = 0;
+  var mouseCurrX   = 0, mouseCurrY   = 0;
+  document.addEventListener('mousemove', function(e) {
+    mouseTargetX = (e.clientX / window.innerWidth  - 0.5) *  0.20;
+    mouseTargetY = (e.clientY / window.innerHeight - 0.5) * -0.12;
+  }, { passive: true });
+
+  var t0 = performance.now();
+
+  function render() {
+    requestAnimationFrame(render);
+    var elapsed = (performance.now() - t0) * 0.001;
+
+    /* Smooth lerp toward cursor */
+    mouseCurrX += (mouseTargetX - mouseCurrX) * 0.035;
+    mouseCurrY += (mouseTargetY - mouseCurrY) * 0.035;
+
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.clearColor(0.043, 0.059, 0.078, 1.0); /* #0B0F14 */
+    gl.clear(gl.COLOR_BUFFER_BIT);
+
+    var aspect = canvas.width / canvas.height;
+    var t = elapsed * 0.00042;
+    var dx = Math.sin(t * 0.78) * 0.018 + mouseCurrX;
+    var dy = Math.cos(t * 0.55) * 0.009 + mouseCurrY;
+
+    gl.uniform1f(uTime,   elapsed);
+    gl.uniform1f(uAspect, aspect);
+    gl.uniform1f(uDX, dx);
+    gl.uniform1f(uDY, dy);
+
+    /* Pass 1 — core (muy tenue) */
+    gl.uniform1f(uSzB, 1.0);  gl.uniform1f(uAlpM, 0.28);
+    gl.drawArrays(gl.POINTS, 0, N);
+
+    /* Pass 2 — corona suave */
+    gl.uniform1f(uSzB, 4.2);  gl.uniform1f(uAlpM, 0.014);
+    gl.drawArrays(gl.POINTS, 0, N);
+
+    /* Pass 3 — difusión amplia */
+    gl.uniform1f(uSzB, 8.0);  gl.uniform1f(uAlpM, 0.005);
+    gl.drawArrays(gl.POINTS, 0, N);
+  }
+  render();
+})();
+</script>
+</body>
+</html>
